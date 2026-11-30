@@ -21,7 +21,7 @@ nvm use
 node hello-node.mjs
 ```
 
-Expected output: `Hello from Node.js!`
+Expected output: `Hello from Node.js, trainee!`
 
 ## Repository hygiene
 
