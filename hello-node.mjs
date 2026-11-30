@@ -1,4 +1,5 @@
-// M01 lab deliverable: alternate greeting for the conflict exercise.
-// This branch edits the same line as feat/hello-node on purpose.
+// M01 lab deliverable: a dependency-free Node script.
+// .mjs makes it native ESM on Node 24+ without a package.json.
+// Add/add conflict resolved by combining both branches' greetings.
 
-console.log("Hello, trainee!");
+console.log("Hello from Node.js, trainee!");
